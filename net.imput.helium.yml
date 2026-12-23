@@ -42,6 +42,8 @@ finish-args:
   - --filesystem=xdg-videos
   - --filesystem=xdg-desktop
   - --persist=.pki
+  # Policies of the host (see helium.sh)
+  - --filesystem=host-etc:ro
   - --env=LD_LIBRARY_PATH=/app/lib/helium:$LD_LIBRARY_PATH
   - --env=CHROME_DEVEL_SANDBOX_DISABLED=1
   - --env=ICU_DATA_PATH=/app/lib/helium
